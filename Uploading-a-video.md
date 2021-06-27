@@ -8,10 +8,10 @@ These are the easy-to-follow steps! By easy, I mean as easy as 123!
 First, go to [DogeWatch Studio](https://doggegamingtime.github.io/dogewatch/studio/). Then, click **UPLOAD**.
 
 ## Step 2
-Upload your video file. Add a title, description and you are nearly done!
+Upload your video.
 
 ## Step 3
-Now, click **PUBLISH**. Yay! Your video is published to DogeWatch!
+Now, create a pull request. It is now under review! **YAYYYYYYYYYYYYYYYYYYYYYYYYYYY**!
 
 # Alternative for Linux
 Go to the DogeWatch terminal app. If you don't have it, click [here](https://youtu.be/agCy92hJDtI).
